@@ -1,0 +1,31 @@
+Sweep,Variant,MeanPd,WorstPfa
+J,A1: single-start nuisance search,0.547175,0.0105
+J,A2: no quotient-preservation gate,0.587975,0.0105
+J,A3: parametric branch only,0.500475,0.0111
+J,A4: no geometry gate (core fusion),0.552925,0.0121
+J,A5: nominal-JNR calibration only,0.63985,0.0483
+J,Full GME-QS,0.587975,0.0105
+JNR,A1: single-start nuisance search,0.47219999999999995,0.0118
+JNR,A2: no quotient-preservation gate,0.615475,0.0144
+JNR,A3: parametric branch only,0.628325,0.0129
+JNR,A4: no geometry gate (core fusion),0.615475,0.0144
+JNR,A5: nominal-JNR calibration only,0.6724249999999999,0.1613
+JNR,Full GME-QS,0.615475,0.0144
+K,A1: single-start nuisance search,0.5797666666666667,0.01
+K,A2: no quotient-preservation gate,0.6795333333333332,0.0105
+K,A3: parametric branch only,0.6977333333333333,0.0126
+K,A4: no geometry gate (core fusion),0.6795333333333332,0.0105
+K,A5: nominal-JNR calibration only,0.7378,0.1259
+K,Full GME-QS,0.6795333333333332,0.0105
+Mismatch,A1: single-start nuisance search,0.593275,0.0139
+Mismatch,A2: no quotient-preservation gate,0.6069,0.0109
+Mismatch,A3: parametric branch only,0.6336999999999999,0.0115
+Mismatch,A4: no geometry gate (core fusion),0.6553249999999999,0.0119
+Mismatch,A5: nominal-JNR calibration only,0.699375,0.1253
+Mismatch,Full GME-QS,0.6553249999999999,0.0119
+Overlap,A1: single-start nuisance search,0.51198,0.0141
+Overlap,A2: no quotient-preservation gate,0.52818,0.0125
+Overlap,A3: parametric branch only,0.4619400000000001,0.0139
+Overlap,A4: no geometry gate (core fusion),0.48018,0.0125
+Overlap,A5: nominal-JNR calibration only,0.5859,0.2954
+Overlap,Full GME-QS,0.52818,0.0125

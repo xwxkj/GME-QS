@@ -1,0 +1,7 @@
+Variant,MeanPd,MinPd,WorstPfa,MeanPdLossVsFull
+A5: nominal-JNR calibration only,0.659475,0.2401,0.2954,-0.05374500000000004
+Full GME-QS,0.60573,0.0759,0.0144,0.0
+A2: no quotient-preservation gate,0.5960449999999999,0.0759,0.0144,0.009685000000000055
+A4: no geometry gate (core fusion),0.5867199999999999,0.0022,0.0144,0.019010000000000082
+A3: parametric branch only,0.572645,0.0,0.0139,0.03308500000000003
+A1: single-start nuisance search,0.53749,0.0759,0.0141,0.06823999999999997

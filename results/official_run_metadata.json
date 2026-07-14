@@ -1,0 +1,25 @@
+{
+  "algorithm": "Guarded Multi-Extremum Quotient-Subspace detector (GME-QS)",
+  "seed_base": 202607,
+  "scenario_points": 20,
+  "calibration_trials_per_jnr_state": 3000,
+  "detection_trials_per_scenario": 10000,
+  "false_alarm_audit_trials_per_jnr_state": 10000,
+  "core_normalizer_trials_per_branch": 800,
+  "robust_jnr_grid_db": [
+    10,
+    18,
+    26,
+    30
+  ],
+  "target_false_alarm_probability": 0.01,
+  "python_reproduction_target": "3.14.6",
+  "locked_packages": {
+    "numpy": "2.5.1",
+    "pandas": "3.0.3",
+    "matplotlib": "3.11.0",
+    "python-docx": "1.2.0",
+    "pillow": "12.3.0"
+  },
+  "release_version": "1.0.1"
+}

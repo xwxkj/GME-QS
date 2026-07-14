@@ -1,0 +1,3 @@
+Variant,Branch,Pd,MaxPfa
+With shifted-perpendicular branch,Geometry-Shift-QC,0.2178,0.0103
+Without shifted-perpendicular branch,Geometry-Bridge-QC,0.0016,0.0103

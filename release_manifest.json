@@ -1,0 +1,33 @@
+{
+  "release": "GME-QS GitHub code release 1.0.1",
+  "algorithm": "Guarded Multi-Extremum Quotient-Subspace detector (GME-QS)",
+  "files": {
+    "README.md": "3ff8ef1896d78ce9081b97655921d493cd07e1b55dbd2dc1b424fc9219f43c0b",
+    "CITATION.cff": "da26cccb3b9c3142fa567fa3ff3918e62df53acf711e14095f140a14a804db3a",
+    "pyproject.toml": "b5084a05cef878620869f08883dfef85f3af151f178df7fcdc7180e9d95d6bda",
+    "requirements.txt": "2d5906cfc4c30937701664de0a2d30d642b932fba3f029efdc2965598af988e1",
+    "requirements-lock.txt": "4aaa40ef3391aa90094a6b849f0989bd62b70561ede4f82a74ddb6f9b88ffb06",
+    "RUN_GME_QS_ON_MAC.sh": "10498d0025d51c39dd209014a3045aacdcf0556d208445605a07424c79479995",
+    "docs/TERMINAL_GUIDE.md": "aa0e03edf92bef416926bd149b001105c07fcb0ba566cc1995e23aeccda9c67d",
+    "docs/REPRODUCIBILITY_AUDIT.md": "26c1708bc45c3f3908b1637fb97abbc75e8486da477ea58c2f1ba99c10075604",
+    "src/gme_qs/detector.py": "2ca7f4dd252b1054cf72af7aa3c97ae8d04e5a9164c99d521bffc26adff1293b",
+    "src/gme_qs/experiments.py": "cd08deb8f6e015a5fa5dc5f019efd94af1ded9afeeebecdebde335691b5cf598",
+    "src/gme_qs/plotting.py": "cb7764f5cd7efec2ecce6d19154390f6c9698aff7d2e78ebddc96ec5149053ae",
+    "scripts/run_all.py": "49bd29f2b4952ce7fae3d7f232f37ac894b451dc5f8604b242a2b2d826549b60",
+    "scripts/run_evaluation.py": "759b2c22fffb2f24ad3ddceaafc9786deafcf92b7557543ea3b96c0b22f7e058",
+    "scripts/run_ablation.py": "30e1a5690b4e2e8995823c8e8d94151e2e650636f052dc3351c4163ece148a1f",
+    "scripts/run_extreme_overlap_ablation.py": "1dbf3f24de0746df679e10d67d9a7735ce9c248b4b656f688a6450ad2d03924f",
+    "scripts/make_figures.py": "d655db134a186c48a414ae3e03fa78638b5d76808def434573931aedb49cde43",
+    "scripts/verify_release.py": "4d7519b79cef453bb75fd8cb4d78dbcca3b1571f0323d742ccf453ac959fe1ad",
+    "results/evaluation/gme_qs_summary.csv": "9765c2be86652a3a96ad33c560b35f2c5fc5da37f86a7eb365f535957a643714",
+    "results/evaluation/gme_qs_vs_external.csv": "da92456e3023cee6a4c1c91c658000640b85bcfde6a50fd1824263fd7828a175",
+    "results/ablation/gme_qs_ablation_summary.csv": "6d3a12812a256c3eabd6279a92c52556a2f881b5cf4c787da75196a9becc423d",
+    "results/ablation/targeted_extreme_overlap_ablation.csv": "c6c4a5e2b8244801fbf03ddc9ea33fdd7e1814aeb5b5ca457cc97d52ed9e5790",
+    "figures/fig1_gme_qs_workflow.png": "fb96552d572404b9aedd79b67a9209c85d320dd7d0429911753be018b28ba165",
+    "figures/fig2_detection_margin.png": "eb3e8541c3cd5b21a0e03b75596681a494bd42c4144bb1bb39523f6a742f9e4c",
+    "figures/fig3_detection_probability.png": "ed8733ad180ee329c672e5f169e9b46419f1f25c52df86105e04b0f5b04c617f",
+    "figures/fig4_false_alarm_audit.png": "29a224b221538abf48fa23e3fb1bc06b526217fde33d37623b38d042ea79f831",
+    "figures/fig5_method_frequency.png": "4c98fc6917d3a1e56163ea87dc938b8781e46289dcf4b8b27d2bd6f17074d6b3",
+    "figures/fig6_component_ablation.png": "6aa471eb8a839ddf234f65b71d397b34d3231a646cce3578ddd61cc57ac9d49c"
+  }
+}
