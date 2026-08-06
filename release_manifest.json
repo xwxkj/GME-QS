@@ -2,7 +2,6 @@
   "release": "GME-QS GitHub code release 1.0.1",
   "algorithm": "Guarded Multi-Extremum Quotient-Subspace detector (GME-QS)",
   "files": {
-    "README.md": "3ff8ef1896d78ce9081b97655921d493cd07e1b55dbd2dc1b424fc9219f43c0b",
     "CITATION.cff": "da26cccb3b9c3142fa567fa3ff3918e62df53acf711e14095f140a14a804db3a",
     "pyproject.toml": "b5084a05cef878620869f08883dfef85f3af151f178df7fcdc7180e9d95d6bda",
     "requirements.txt": "2d5906cfc4c30937701664de0a2d30d642b932fba3f029efdc2965598af988e1",
