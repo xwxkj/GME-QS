@@ -1,8 +1,11 @@
 # GME-QS
 
-Reproducible research code for the **Guarded Multi-Extremum
-Quotient-Subspace Detector (GME-QS)** for structured mainlobe deceptive
-interference.
+GME-QS is the public software implementation of the **Multi-Extremum
+Scenario-Adaptive Guarded-Ensemble Quotient-Subspace detector (ME-SAGE-QS)**
+described in the accompanying manuscript.
+
+The repository name **GME-QS** is retained as the software-release name,
+whereas **ME-SAGE-QS** denotes the detector name used in the manuscript.
 
 ## Release status
 
@@ -51,7 +54,7 @@ figures/                    600-dpi PNG and vector PDF figures
 ## Quick start
 
 ```bash
-git clone https://github.com/<USER_OR_ORG>/GME-QS.git
+git clone https://github.com/xwxkj/GME-QS.git
 cd GME-QS
 chmod +x RUN_GME_QS_ON_MAC.sh
 
