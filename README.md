@@ -2,6 +2,8 @@
 
 Python code and simulation results for the Multi-Extremum Scenario-Adaptive Guarded-Ensemble Quotient-Subspace detector, version 1.1.0-rc2. The workbook, trial records and five figures from the macOS run are in [results/](results/).
 
+Software authors: Kaijie Xu and Yaojun Wu.
+
 ## Verify the results
 
 From the repository root, run
@@ -22,7 +24,7 @@ The simulations require 64-bit Python 3.12 or later on macOS or Windows. Install
 | `python3 main.py --check` | Run a smaller functional test in a temporary directory. |
 | `python3 main.py --pack-results` | Verify the archived files and write a ZIP in the directory above the repository. |
 
-On Windows, use `python` in place of `python3`. If the manifest status is `report_pending`, the default command rebuilds the workbook and figures from the saved trials.
+On Windows, use `python` in place of `python3`. Download the ZIP or clone with `git clone -c core.autocrlf=false https://github.com/xwxkj/GME-QS.git` to preserve the line endings used by the checksum verification. If the manifest status is `report_pending`, the default command rebuilds the workbook and figures from the saved trials.
 
 ## Experiments
 
