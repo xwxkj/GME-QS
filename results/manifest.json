@@ -1,0 +1,132 @@
+{
+  "identity": "bf0ab3f537ec3e08dcbb5a09bec790c71d171a50cb7235f5fd3f71dabeff0c7c",
+  "version": "1.1.0-rc2",
+  "protocol": {
+    "budget": {
+      "normalization": 20000,
+      "calibration": 50000,
+      "detection": 20000,
+      "audit": 100000,
+      "batch": 2000
+    },
+    "main_records": 10,
+    "sensitivity_records": 10,
+    "search_records": 10,
+    "wang_records": 10,
+    "root_seed": 20261123
+  },
+  "environment": {
+    "system": "Darwin",
+    "machine": "arm64",
+    "os_release": "27.2.0",
+    "python": "3.12.13",
+    "dependencies": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2",
+      "XlsxWriter": "3.3.4"
+    },
+    "blas_threads": 1
+  },
+  "source_files": {
+    "main.py": "cef12b16b8af02cf0983a148a26d977664cc2d47e2aa7b410a4ae1890e69c7b5",
+    "requirements.txt": "4e612988521145715720b2c2e5e9c55b870cd160f337ae3105aad9caaafcc308",
+    "code/comparisons.py": "5e74227d9cbbc9c3e30ba4ecf826a3f80c3c4326398b5202f345d3cc411bc355",
+    "code/detector.py": "65e16fc491e6fe97265c7d4f696fd2453de014324f1ca9dedbbae36209eb30b3",
+    "code/experiments.py": "61cf440e5646754ac04eae5cc055b726e1fcc5c8c9a35536e951126c2f8c30ce",
+    "code/inference.py": "3949841fe88f0687af2232e2577d6d78e3b0aea66bde05bcbf854fa5a2129138",
+    "code/report.py": "bc80f27892c97ccd4787c2168571b8a11acb02e4042088962495a13f0d7a5a3f",
+    "code/samples.py": "61a942814d873d0d3268da88c1260074486737ae814b288b9d3e50113dd2e54d",
+    "code/settings.py": "5a6284959068997aeff4928f47f2e1c87431e98f146d105a371523645628f49a",
+    "code/simulation.py": "bf9ea4afcd1f222014ca8cfa0183aea5b74d12e8e411167d78d46a81e894bbd0",
+    "code/wang.py": "3422e6f282a6d81770d5b847cbfb642d306795cd22f015ff4f0a5c95c2a1366f"
+  },
+  "started_utc": "2026-11-23T23:40:40+00:00",
+  "experiment_counts": {
+    "E01": 200,
+    "E02": 30,
+    "E03": 60,
+    "E04": 20
+  },
+  "figure_style": {
+    "font": "Times New Roman",
+    "font_file": "Times New Roman.ttf",
+    "font_sizes_pt": [
+      8,
+      10
+    ]
+  },
+  "run_mode": "local complete evaluation",
+  "primary_observation_model": "synthetic complex vector observations",
+  "random_streams": "PCG64; SeedSequence(root, scene, record, stage, coordinates); fixed batch size",
+  "inference_scope": "Conditional finite-grid calibration; outer-record intervals are approximate.",
+  "validation": {
+    "order_data_groups": 20,
+    "frozen_nominal_matches": 10,
+    "selected_core_matches": 174,
+    "nonfusion_calibration_matches": 9,
+    "equal_budget_search_records": 20,
+    "wang_identity_cases": 420,
+    "wang_identity_decision_disagreements": 0,
+    "wang_max_absolute_error": 4.305888978706207e-12,
+    "wang_rank_and_scale_checks": 80
+  },
+  "completed_utc": "2026-11-23T23:45:29+00:00",
+  "completed_jobs": 310,
+  "status": "complete",
+  "eligible_for_manuscript_review": true,
+  "output_files": {
+    "Experiments.xlsx": "d2d763dd19ad7523dd8e3701b9d370367700130d5929a52b8d59a84f6824ad20",
+    "Fig01_Detection.pdf": "5ba8338857a350576e66f19466bb2e578efece8849a83f57a96d85647c72ec15",
+    "Fig01_Detection.png": "8c995985e6a034f5e3b509a2e378456334cb28e49bf675dfefc4792ffdf7cfc1",
+    "Fig02_False_Alarm.pdf": "1e5e981f5d62b197e449fc9b9246ffcef34e9a0b74f04e60f2b0457b6530b89d",
+    "Fig02_False_Alarm.png": "2484e2f99414570a2a8ea0a2e46ed0b02d24bdc3a39d89cd0f3fcdd5d63cda78",
+    "Fig03_Wang.pdf": "bb9fd46e170326ad535455ac9d5ab93a7231ff759a1184364bb85c4cc7b89933",
+    "Fig03_Wang.png": "e9fd120f6e49049dcc1410fbd2307e611e62ead18a4c494e779ee39bcfdcf7cb",
+    "Fig04_Wang_Common.pdf": "65730c4b80646d798b79cad8f222082add421285340dc4369ec9d1a5e0f1d190",
+    "Fig04_Wang_Common.png": "50a53899e2307145d5e7844e379ac48bb02cfbad1f359e65f02a8578bba07899",
+    "Fig05_Order_Sensitivity.pdf": "609c974b0d52933294f6707d5b6d19f5419d74d865934a67008518da35c1786e",
+    "Fig05_Order_Sensitivity.png": "53e3582d97dd7c33456b12f925bada3225124d3d5963e6bd4fc394eda247bd54",
+    "records.json.gz": "189e3c84b0c2aa6837b01a5aed40bd155579235cb16a22c07e3a6e9e46c76372"
+  },
+  "simulation_source_hashes": {
+    "requirements.txt": "4e612988521145715720b2c2e5e9c55b870cd160f337ae3105aad9caaafcc308",
+    "code/comparisons.py": "5e74227d9cbbc9c3e30ba4ecf826a3f80c3c4326398b5202f345d3cc411bc355",
+    "code/detector.py": "65e16fc491e6fe97265c7d4f696fd2453de014324f1ca9dedbbae36209eb30b3",
+    "code/experiments.py": "61cf440e5646754ac04eae5cc055b726e1fcc5c8c9a35536e951126c2f8c30ce",
+    "code/inference.py": "3949841fe88f0687af2232e2577d6d78e3b0aea66bde05bcbf854fa5a2129138",
+    "code/samples.py": "61a942814d873d0d3268da88c1260074486737ae814b288b9d3e50113dd2e54d",
+    "code/settings.py": "029cdb3fb334cdc9faeb4011d373b280737f5686adf773fdcdb5421e782e9cd1",
+    "code/simulation.py": "bf9ea4afcd1f222014ca8cfa0183aea5b74d12e8e411167d78d46a81e894bbd0",
+    "code/wang.py": "3422e6f282a6d81770d5b847cbfb642d306795cd22f015ff4f0a5c95c2a1366f"
+  },
+  "original_manifest_sha256": "b5338751940abd911d8f3a72030c79476a6b13501b6c704d1ccfcfcf49d00bab",
+  "report_edition": "five figures",
+  "report_source_files": {
+    "main.py": "1db617e661c17c3fc84ad67a157ecd5aa85cb5ac5ec1bed6191cc2795ef56de9",
+    "requirements.txt": "4e612988521145715720b2c2e5e9c55b870cd160f337ae3105aad9caaafcc308",
+    "code/comparisons.py": "5e74227d9cbbc9c3e30ba4ecf826a3f80c3c4326398b5202f345d3cc411bc355",
+    "code/detector.py": "65e16fc491e6fe97265c7d4f696fd2453de014324f1ca9dedbbae36209eb30b3",
+    "code/experiments.py": "61cf440e5646754ac04eae5cc055b726e1fcc5c8c9a35536e951126c2f8c30ce",
+    "code/inference.py": "3949841fe88f0687af2232e2577d6d78e3b0aea66bde05bcbf854fa5a2129138",
+    "code/report.py": "c751c1edfcab022e46e97da99e347929e08f91bffc72bdf36372ea449fbcba37",
+    "code/samples.py": "61a942814d873d0d3268da88c1260074486737ae814b288b9d3e50113dd2e54d",
+    "code/settings.py": "400212b9b60b3de252781af2218be88cf30a29f86daa08c648da95e5cfd92b73",
+    "code/simulation.py": "bf9ea4afcd1f222014ca8cfa0183aea5b74d12e8e411167d78d46a81e894bbd0",
+    "code/wang.py": "3422e6f282a6d81770d5b847cbfb642d306795cd22f015ff4f0a5c95c2a1366f"
+  },
+  "report_environment": {
+    "system": "Darwin",
+    "machine": "arm64",
+    "os_release": "27.2.0",
+    "python": "3.12.13",
+    "dependencies": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "matplotlib": "3.11.2",
+      "XlsxWriter": "3.3.4"
+    },
+    "blas_threads": 1
+  },
+  "report_generated_utc": "2026-11-24T00:10:29+00:00"
+}

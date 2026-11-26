@@ -3,3 +3,5 @@
 *.pdf binary
 *.docx binary
 *.zip binary
+*.xlsx binary
+*.gz binary

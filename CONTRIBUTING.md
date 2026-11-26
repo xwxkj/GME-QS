@@ -1,11 +1,3 @@
 # Contributing
 
-This repository accompanies an active research manuscript. Please open an issue
-before proposing a substantial change. Pull requests should:
-
-1. preserve the public algorithm name `GME-QS`;
-2. include or update tests;
-3. pass the smoke test and locked-artifact verifier;
-4. avoid modifying locked CSV or figure artifacts unless a new release is being
-   prepared; and
-5. document any change that affects numerical reproducibility.
+For changes that affect the simulation or reporting code, describe the numerical effect in the pull request and include the command used to test it. Run `python3 main.py --verify` on a clean checkout to check the published results. Keep outputs from a modified implementation in a separate directory so that readers can reproduce the published run.

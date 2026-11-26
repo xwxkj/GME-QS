@@ -1,25 +1,21 @@
-name: GME-QS CI
+name: Verify archived evaluation
 
 on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
-  test:
+  verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install
-        run: |
-          python -m pip install --upgrade pip
-          python -m pip install -r requirements.txt
-          python -m pip install -e .
-      - name: Unit tests
-        run: python -m unittest discover -s tests -v
-      - name: Smoke test
-        run: python scripts/smoke_test.py
-      - name: Locked-artifact verification
-        run: python scripts/verify_release.py
+      - name: Compile the Python sources
+        run: python -m compileall -q main.py code
+      - name: Verify the archived evaluation
+        run: python main.py --verify

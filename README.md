@@ -1,127 +1,46 @@
-# GME-QS
+# ME-SAGE-QS
 
-GME-QS is the public software implementation of the **Multi-Extremum
-Scenario-Adaptive Guarded-Ensemble Quotient-Subspace detector (ME-SAGE-QS)**
-described in the accompanying manuscript.
+Python code and simulation results for the Multi-Extremum Scenario-Adaptive Guarded-Ensemble Quotient-Subspace detector, version 1.1.0-rc2. The workbook, trial records and five figures from the macOS run are in [results/](results/).
 
-The repository name **GME-QS** is retained as the software-release name,
-whereas **ME-SAGE-QS** denotes the detector name used in the manuscript.
+## Verify the results
 
-## Release status
+From the repository root, run
 
-This repository contains the code, locked numerical results, publication
-figures, and reproducibility checks used by the accompanying manuscript. The
-implementation has been tested on macOS with Python 3.14 and in CI with Python
-3.12. The nuisance order is treated as a prescribed or independently estimated
-pre-CUT input.
-
-The recent published methods in the comparison pool are represented by
-principle-matched common-domain adapters. They are **not** end-to-end
-reproductions of the native waveform, range-Doppler, or beamforming systems in
-the cited articles.
-
-## Locked results
-
-| Quantity | Locked result |
-|---|---:|
-| Scenario points | 20 |
-| Strict positive margins | 17 |
-| Statistical ties | 2 |
-| Negative margins | 1 |
-| Mean detection probability | 0.60573 |
-| Mean margin | +0.10329 |
-| Minimum raw margin | -0.01540 |
-| Worst empirical false-alarm probability | 0.0144 |
-
-The component-ablation table and targeted extreme-overlap experiment are stored
-under `results/ablation/`.
-
-## Repository layout
-
-```text
-src/gme_qs/                 Importable Python package
-scripts/run_evaluation.py   20-regime main evaluation
-scripts/run_ablation.py     Six-variant component ablation
-scripts/run_all.py          Resumable end-to-end runner
-scripts/make_figures.py     Publication-figure generator
-scripts/verify_release.py   Code/result/figure consistency audit
-results/evaluation/         Locked terminal-produced evaluation CSV files
-results/ablation/           Locked terminal-produced ablation CSV files
-reproduction/               Verified terminal-run copies
-figures/                    600-dpi PNG and vector PDF figures
+```sh
+python3 main.py --verify
 ```
 
-## Quick start
+The command uses the Python standard library. It checks the source files, trial records, workbook and figures against the SHA-256 hashes in `results/manifest.json`. The supplied run reports `Result integrity: PASS` and `Completed tasks: 310`.
 
-```bash
-git clone https://github.com/xwxkj/GME-QS.git
-cd GME-QS
-chmod +x RUN_GME_QS_ON_MAC.sh
+## Run the simulations
 
-# One-scenario functional test
-./RUN_GME_QS_ON_MAC.sh --smoke
+The simulations require 64-bit Python 3.12 or later on macOS or Windows. Install Times New Roman for figure export. The program generates the observations and installs missing Python dependencies in a project environment when needed.
 
-# Verify locked numerical results and figure hashes
-./RUN_GME_QS_ON_MAC.sh --verify
-```
+| Command | Purpose |
+| --- | --- |
+| `python3 main.py` | Verify and package the supplied results. In a separate checkout with an empty `results/` directory, run all four experiments. |
+| `python3 main.py --check` | Run a smaller functional test in a temporary directory. |
+| `python3 main.py --pack-results` | Verify the archived files and write a ZIP in the directory above the repository. |
 
-A small 20-regime functional run is available through:
+On Windows, use `python` in place of `python3`. If the manifest status is `report_pending`, the default command rebuilds the workbook and figures from the saved trials.
 
-```bash
-./RUN_GME_QS_ON_MAC.sh --quick
-```
+## Experiments
 
-Quick-run probabilities are intentionally noisy and are not the manuscript
-numbers.
+| ID | Experiment | Tasks |
+| --- | --- | ---: |
+| E01 | Detection probability and false-alarm rate across five parameter sweeps | 200 |
+| E02 | One-step and two-step detectors of Wang et al. under the homogeneous model | 30 |
+| E03 | Sensitivity to the assumed interference order and to changes in order after calibration | 60 |
+| E04 | Search methods at equal evaluation budgets and variability across learning records | 20 |
 
-## Official Monte Carlo reproduction
+Each point in the main study uses ten independent learning records. The 20 sweep points cover 16 distinct parameter configurations because the five sweeps share a nominal configuration. Each occurrence of that configuration uses fresh records. Sample counts, parameter values and random seeds are in [code/settings.py](code/settings.py).
 
-The locked protocol uses 3,000 calibration trials per JNR state, 10,000 H1
-trials per scenario, 10,000 H0 audit trials per JNR state, and 800 null samples
-per core-branch normalizer:
+At 18 of the 20 sweep points, ME-SAGE-QS had a higher mean detection probability than the strongest method in the main comparison group. Five of these gains and both losses were significant after Holm adjustment at the 5% level. Fixed core fusion was evaluated separately. Its mean detection probability across the 20 points was 0.5919, compared with 0.5805 for ME-SAGE-QS.
 
-```bash
-./RUN_GME_QS_ON_MAC.sh --official
-```
+## Results and figures
 
-If interrupted:
+[Experiments.xlsx](results/Experiments.xlsx) contains the settings, detection and false-alarm counts, paired comparisons, calibration results and search statistics. The E02 worksheets give the single-snapshot reductions used for the one-step and two-step comparisons. [Wang et al. (2020)](https://doi.org/10.1016/j.dsp.2020.102757)
 
-```bash
-./RUN_GME_QS_ON_MAC.sh --resume-official
-```
+The five figures are available as 600 dpi PNGs and vector PDFs. The separation-axis labels in Figures 1 and 2 and the comparison-method legend in Figure 1 differ in wording or layout between the archive and the manuscript. Both use the same plotted data.
 
-At completion, the runner compares every newly generated evaluation and
-ablation CSV against the locked release CSVs. A successful run ends with a JSON
-report whose `status` is `PASS`.
-
-## Figure regeneration
-
-Every figure is generated from terminal CSV outputs and saved as both 600-dpi
-PNG and vector PDF:
-
-```bash
-./RUN_GME_QS_ON_MAC.sh --figures-only
-```
-
-Generated figures are written to `figures/generated/`; locked release figures
-in `figures/` are never overwritten.
-
-## Development checks
-
-```bash
-python3 -m pip install -e '.[dev]'
-python3 -m unittest discover -s tests -v
-ruff check src scripts tests
-black --check src scripts tests
-```
-
-## Citation
-
-Citation metadata are provided in `CITATION.cff`. Until the accompanying paper
-is published, cite the repository release and include the release tag or commit
-hash used for the experiment.
-
-## License
-
-A software license has not yet been selected. See `LICENSE_NOT_SELECTED.md`
-before making the repository public.
+[records.json.gz](results/records.json.gz) contains the simulation records. [manifest.json](results/manifest.json) lists the software versions, task counts and file hashes.

@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite this repository release and the accompanying article when available."
-title: "GME-QS: Guarded Multi-Extremum Quotient-Subspace Detection"
-version: 1.0.1
-date-released: 2026-07-14
+title: "ME-SAGE-QS: Multi-Extremum Scenario-Adaptive Guarded-Ensemble Quotient-Subspace Detection"
+version: 1.1.0-rc2
+date-released: 2026-11-26
 authors:
   - family-names: Xu
     given-names: Kaijie
